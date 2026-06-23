@@ -1,0 +1,34 @@
+{
+  "overview": "A Neural Network (Multi-Layer Perceptron) is a computing system inspired by biological neural networks. It consists of interconnected layers of nodes (neurons) that can learn complex patterns through training. The MLP is a feedforward neural network with one or more hidden layers between input and output.",
+  "howItWorks": "Neural networks process information through forward propagation: input data flows through the network layer by layer. Each neuron applies a weighted sum of its inputs followed by a non-linear activation function. Training uses backpropagation to calculate gradients and gradient descent to update weights, minimizing the loss function.",
+  "advantages": [
+    "Can approximate any continuous function (universal approximation)",
+    "Captures extremely complex, non-linear relationships",
+    "Handles high-dimensional data effectively",
+    "Learns feature representations automatically (representation learning)",
+    "Can be extended to complex architectures (CNN, RNN, transformers)"
+  ],
+  "disadvantages": [
+    "Requires large amounts of data to train effectively",
+    "Computationally expensive and slow to train",
+    "Hard to interpret - often called a 'black box'",
+    "Many hyperparameters to tune (architecture, learning rate, etc.)",
+    "Prone to overfitting without proper regularization"
+  ],
+  "mathIntuition": "Forward pass: a[l] = σ(W[l]·a[l-1] + b[l]). Backprop uses chain rule to compute dL/dW = dL/da · da/dz · dz/dW. Gradient descent: W = W - η · dL/dW. The activation function σ introduces non-linearity. Common activation functions: ReLU (max(0,z)), sigmoid (1/(1+e⁻ᶻ)), tanh.",
+  "examples": [
+    "Image recognition and classification",
+    "Natural language processing",
+    "Speech recognition",
+    "Game playing (reinforcement learning)",
+    "Time series forecasting"
+  ],
+  "commonMistakes": [
+    "Using too few or too many hidden layers/neurons",
+    "Learning rate too high (divergence) or too low (slow convergence)",
+    "Not normalizing/standardizing input features",
+    "Training for too few epochs (underfitting) or too many (overfitting)",
+    "Not using appropriate activation functions for the task"
+  ],
+  "complexity": "Training: O(n · epochs · Σ(W[l])), Prediction: O(Σ(W[l])), where n = samples, W[l] = weights in layer l"
+}

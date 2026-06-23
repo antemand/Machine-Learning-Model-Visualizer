@@ -1,0 +1,34 @@
+{
+  "overview": "Support Vector Machine (SVM) is a powerful classification algorithm that finds the optimal hyperplane that best separates different classes. It maximizes the margin between classes while allowing some misclassification (soft margin). SVM can handle non-linear boundaries using the kernel trick.",
+  "howItWorks": "SVM finds the hyperplane that maximizes the distance (margin) between the closest points of different classes (support vectors). For non-linear problems, it uses kernel functions to project data into higher-dimensional space. The C parameter controls the trade-off between margin width and training error.",
+  "advantages": [
+    "Effective in high-dimensional spaces",
+    "Memory efficient - uses only support vectors for prediction",
+    "Versatile with different kernel functions (linear, RBF, polynomial)",
+    "Works well with clear margin of separation",
+    "Has strong theoretical foundations (VC dimension)"
+  ],
+  "disadvantages": [
+    "Doesn't provide direct probability estimates",
+    "Performance degrades with large datasets (O(n²) training)",
+    "Sensitive to parameter choices (C, kernel, gamma)",
+    "Hard to interpret with non-linear kernels",
+    "Requires careful data preprocessing and scaling"
+  ],
+  "mathIntuition": "SVM solves: minimize ||w||² subject to yᵢ(w·xᵢ + b) ≥ 1 for all i. The margin is 2/||w||. Support vectors are the data points on the margin boundaries. For non-linear cases, the kernel function K(xᵢ, xⱼ) = φ(xᵢ)·φ(xⱼ) maps data to a higher dimension without explicit computation.",
+  "examples": [
+    "Image classification tasks",
+    "Text categorization and sentiment analysis",
+    "Bioinformatics (protein classification)",
+    "Handwriting recognition",
+    "Face detection"
+  ],
+  "commonMistakes": [
+    "Not scaling features - SVM is very sensitive to feature scales",
+    "Using the wrong kernel for the data structure",
+    "Setting C too high (overfitting) or too low (underfitting)",
+    "Using SVM with very large datasets",
+    "Not tuning gamma parameter for RBF kernel"
+  ],
+  "complexity": "Training: O(n² · d) to O(n³ · d), Prediction: O(n_sv · d), where n = samples, n_sv = support vectors, d = features"
+}

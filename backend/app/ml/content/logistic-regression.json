@@ -1,0 +1,34 @@
+{
+  "overview": "Logistic Regression is a classification algorithm that predicts the probability of a binary outcome. Despite its name, it's used for classification, not regression. It applies the sigmoid function to a linear combination of features to produce a probability between 0 and 1.",
+  "howItWorks": "The algorithm applies the sigmoid function σ(z) = 1/(1 + e^(-z)) to the linear combination of inputs. The decision boundary is where the probability equals 0.5. Training uses maximum likelihood estimation (MLE) via gradient descent to find the optimal coefficients.",
+  "advantages": [
+    "Outputs well-calibrated probabilities",
+    "Simple and efficient to train",
+    "Works well with linearly separable classes",
+    "Less prone to overfitting than more complex models",
+    "Feature importance can be interpreted from coefficients"
+  ],
+  "disadvantages": [
+    "Assumes linear decision boundary",
+    "Can underperform with complex, non-linear relationships",
+    "Requires sufficient samples per class",
+    "Sensitive to outliers and multicollinearity",
+    "May need feature engineering for better performance"
+  ],
+  "mathIntuition": "The log-odds (logit) is modeled as a linear function: ln(p/(1-p)) = β₀ + β₁x₁ + ... + βᵢxᵢ. The sigmoid function maps this to a probability. Training maximizes the log-likelihood: L(β) = Σ[yᵢln(pᵢ) + (1-yᵢ)ln(1-pᵢ)].",
+  "examples": [
+    "Email spam detection (spam vs. not spam)",
+    "Credit risk assessment (default vs. no default)",
+    "Medical diagnosis (disease present vs. absent)",
+    "Customer churn prediction (will leave vs. stay)",
+    "Ad click-through prediction (click vs. no click)"
+  ],
+  "commonMistakes": [
+    "Using accuracy on imbalanced datasets",
+    "Not checking for linear separability",
+    "Ignoring feature scaling",
+    "Using too many correlated features",
+    "Not calibrating probabilities for production use"
+  ],
+  "complexity": "Training: O(n · d · iter), Prediction: O(d), where n = samples, d = features, iter = iterations"
+}

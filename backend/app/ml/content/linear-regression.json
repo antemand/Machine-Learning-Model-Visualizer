@@ -1,0 +1,34 @@
+{
+  "overview": "Linear Regression is a fundamental statistical method that models the relationship between a dependent variable and one or more independent variables by fitting a linear equation to observed data. It's one of the simplest and most widely used machine learning algorithms.",
+  "howItWorks": "Linear regression finds the best-fitting straight line through the data points. The line is defined by the equation y = mx + b (for simple regression) or the multivariate form. The algorithm minimizes the sum of squared residuals (differences between observed and predicted values) using the method of Ordinary Least Squares (OLS).",
+  "advantages": [
+    "Simple to understand and interpret",
+    "Fast to train and predict",
+    "Works well with linearly separable data",
+    "Provides coefficient estimates that show feature importance",
+    "Strong statistical foundation with well-understood properties"
+  ],
+  "disadvantages": [
+    "Assumes linear relationship between variables",
+    "Sensitive to outliers",
+    "Prone to overfitting with many features",
+    "Assumes independence of features",
+    "Limited expressiveness for complex patterns"
+  ],
+  "mathIntuition": "The goal is to find coefficients β that minimize the sum of squared errors: RSS(β) = Σ(yᵢ - Xᵢβ)². This is solved analytically as β = (X^T X)^(-1) X^T y. The R² metric tells us what proportion of variance in the target is explained by the features.",
+  "examples": [
+    "Predicting house prices based on square footage and location",
+    "Forecasting sales based on advertising spend",
+    "Estimating exam scores from study hours",
+    "Predicting energy consumption from temperature",
+    "Analyzing relationship between experience and salary"
+  ],
+  "commonMistakes": [
+    "Assuming correlation implies causation",
+    "Not checking for outliers before fitting",
+    "Ignoring multicollinearity between features",
+    "Using linear regression for classification problems",
+    "Not scaling features when they have different units"
+  ],
+  "complexity": "Training: O(n · d²), Prediction: O(d), where n = samples, d = features"
+}

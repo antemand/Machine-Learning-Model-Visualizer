@@ -1,0 +1,35 @@
+{
+  "overview": "Random Forest is an ensemble learning method that constructs multiple decision trees at training time and outputs the class that is the mode of the classes (classification) or mean prediction (regression) of the individual trees. It corrects for decision trees' tendency to overfit to their training set.",
+  "howItWorks": "Random Forest builds many decision trees, each trained on a random bootstrap sample of the data. At each split, only a random subset of features is considered. This randomness decorrelates the trees, making the ensemble more robust and less prone to overfitting than individual trees.",
+  "advantages": [
+    "High accuracy on many problems, often a top performer",
+    "Handles both numerical and categorical features well",
+    "Robust to outliers and noise in the data",
+    "Provides feature importance rankings",
+    "Does not require feature scaling",
+    "Less prone to overfitting than single decision trees"
+  ],
+  "disadvantages": [
+    "More complex and less interpretable than single trees",
+    "Computationally expensive for large ensembles",
+    "Can be memory-intensive",
+    "May overfit on noisy datasets if not properly tuned",
+    "Less suitable for real-time applications due to prediction time"
+  ],
+  "mathIntuition": "Each tree is grown on a bootstrap sample (sampling with replacement). Feature randomness at splits reduces tree correlation. The ensemble prediction is the majority vote (classification) or average (regression). Out-of-bag (OOB) error provides a built-in validation estimate without separate test data.",
+  "examples": [
+    "Customer churn prediction",
+    "Fraud detection in banking",
+    "Remote sensing and land cover classification",
+    "Medical diagnosis with many symptoms",
+    "Stock market prediction (ensemble of models)"
+  ],
+  "commonMistakes": [
+    "Using too many trees without improving performance",
+    "Not tuning n_estimators and max_depth together",
+    "Ignoring the out-of-bag (OOB) score",
+    "Using default parameters without validation",
+    "Not considering that RF can still overfit with very noisy data"
+  ],
+  "complexity": "Training: O(t · n · log n · d), Prediction: O(t · depth), where t = trees, n = samples, d = features"
+}

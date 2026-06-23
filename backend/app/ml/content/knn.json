@@ -1,0 +1,34 @@
+{
+  "overview": "K-Nearest Neighbors (KNN) is a simple, instance-based learning algorithm that classifies new data points based on the majority vote of their k nearest neighbors in the feature space. It's a non-parametric, lazy learning algorithm that stores all training data and performs classification at prediction time.",
+  "howItWorks": "For a new data point, KNN finds the k closest training examples using a distance metric (typically Euclidean distance). The new point is classified by majority vote among its neighbors. The choice of k is crucial: small k captures fine patterns but may overfit, large k reduces noise but may underfit.",
+  "advantages": [
+    "Simple to understand and implement",
+    "No training phase - just stores the data",
+    "Naturally handles multi-class problems",
+    "Adapts easily to new data",
+    "No assumptions about data distribution"
+  ],
+  "disadvantages": [
+    "Computationally expensive for large datasets (O(n) per prediction)",
+    "Sensitive to irrelevant features and feature scales",
+    "Performs poorly with high-dimensional data (curse of dimensionality)",
+    "Requires careful selection of k and distance metric",
+    "Memory-intensive - stores all training data"
+  ],
+  "mathIntuition": "Euclidean distance: d(x, y) = √(Σ(xᵢ - yᵢ)²). For a new point, find k nearest neighbors, then assign the most common class: ŷ = mode{y₁, y₂, ..., yₖ}. The decision boundary is implicitly defined by the training data and the value of k.",
+  "examples": [
+    "Handwriting recognition (identifying digits)",
+    "Recommendation systems (finding similar users)",
+    "Image classification (finding similar images)",
+    "Pattern recognition in finance",
+    "Identifying similar documents"
+  ],
+  "commonMistakes": [
+    "Not scaling features before applying KNN",
+    "Choosing k without cross-validation",
+    "Using KNN with high-dimensional data",
+    "Not handling ties in majority voting",
+    "Using Euclidean distance with categorical features"
+  ],
+  "complexity": "Training: O(1), Prediction: O(n · d), where n = samples, d = features"
+}
